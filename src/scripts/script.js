@@ -7,7 +7,6 @@ const burguerSpan = burguerMenu.querySelector("#burguer-menu span");
 burguerMenu.addEventListener("click", () => {
   burguerMenu.classList.toggle("active");
   burguerSpan.classList.toggle("active");
-
   sideBar.classList.toggle("enter");
 });
 
@@ -43,9 +42,24 @@ const enterInScreen = new IntersectionObserver((entries) => {
     }
   });
 }, {
-  threshold: 0.8
+  threshold: 0.9
 });
 
 cards.forEach(card => {
   enterInScreen.observe(card);
 });
+
+const welcomeSection = document.querySelector(".welcome-section");
+const waves = welcomeSection.querySelector("svg");
+const text = welcomeSection.querySelector(".container-text");
+function paralaxEffect(...elements){
+  window.addEventListener('scroll', () => {
+     const scrollPosition = window.scrollY;
+      elements.forEach(e => {
+        e.style.transform = `translateY(${scrollPosition * 0.5}px)`;
+
+      })
+  })
+}
+
+paralaxEffect(waves, text)

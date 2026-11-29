@@ -12,16 +12,6 @@ body {
   max-width: 100vw;
 }
 
-#scroll-progress {
-  position: fixed;
-  top: 0;
-  left: 0;
-  height: 3px;
-  width: 0%;
-  background: var(--primary-color);
-  z-index: 9999;
-  transition: width 0.1s linear;
-}
 
 main {
   position: relative;
@@ -144,12 +134,16 @@ main {
   width: 100%;
   padding-top: 14vh;
   position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  z-index: 2;
 }
 
 .container-text {
   text-align: center;
   padding: 30px;
   width: 100%;
+  z-index: 2;
 
   & h2 {
     animation: fadeIn 1s ease-out;
@@ -167,12 +161,14 @@ main {
 
 svg {
   position: absolute;
-  z-index: -1;
+  z-index: 1;
   top: 0%;
   left: 0;
   width: 100%;
   height: 100%;
   box-sizing: border-box;
+  will-change: transform;
+  inset: 0;
   display: block;
   background-color: var(--primary);
   background-image: linear-gradient(to bottom, var(--primary));
@@ -311,7 +307,6 @@ svg {
   height: 100%;
 
   @media (max-width: 1070px) {
-    /* flex-wrap: wrap; */
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -401,3 +396,4 @@ footer {
   background: #000;
   text-align: center;
 }
+
