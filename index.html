@@ -34,7 +34,10 @@
 
   <body id="home">
     <header class="header-navigation">
-      <h1>WAVE 013</h1>
+      <h1>
+        <a href="#welcome-section">
+          WAVE 013</h1>
+        </a>
       <nav>
         <div id="burguer-menu">
           <span></span>
@@ -43,7 +46,7 @@
     </header>
 
     <main>
-      <section class="welcome-section">
+      <section class="welcome-section" id="welcome-section">
         <div class="container-text">
           <h2>wave 013</h2>
           <p>Navegue pelo litoral paulista!</p>
@@ -281,6 +284,129 @@
             id="surfboard-img"
           />
         </div>
+      </section>
+
+      <section id="attractions">
+        <div id="attraction-text">
+          <h3>Conheça os 5 melhores pontos turísticos da nossa região!</h3>
+          <p>Separamos lugares especiais para você conhecer.</p>
+        </div>
+        <div id="carousel-container">
+          <ul id="attractions-list">
+            <li>
+              <a href="./src/pages/praia-grande.html">
+                <img src="./src/img/praia-grande-2.jpg" alt="Imagem da Praia Grande">
+                <p>Praia Grande</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/serra-do-mar.html">
+                <img src="./src/img/serra-do-mar.jpeg" alt="Imagem da Serra do Mar">
+                <p>Serra do Mar</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/bertioga.html">
+                <img src="./src/img/guia-de-bertioga.webp" alt="Imagem de Bertioga">
+                <p>Bertioga</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/cubatao.html">
+                <img src="./src/img/mongagua.jpg" alt="Imagem de Cubatão">
+                <p>Mongaguá</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/santos.html">
+                <img src="./src/img/santos-2.jpg" alt="Imagem de Santos">
+                <p>Santos</p>
+              </a>
+            </li>
+          </ul>
+
+          <div id="buttons-container">
+            <button id="prev">&longleftarrow;</button>
+            <button id="next">&longrightarrow;</button>
+          </div>
+
+        </div>
+
+         <svg
+          version="1.1"
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          x="0px"
+          y="0px"
+          width="100%"
+          height="100%"
+          viewBox="0 0 1600 900"
+          preserveAspectRatio="xMidYMax slice"
+        >
+          <defs>
+            <linearGradient id="bg">
+              <stop
+                offset="0%"
+                style="stop-color: rgba(130, 158, 249, 0.06)"
+              ></stop>
+              <stop
+                offset="50%"
+                style="stop-color: rgba(76, 190, 255, 0.6)"
+              ></stop>
+              <stop
+                offset="100%"
+                style="stop-color: rgba(115, 209, 72, 0.2)"
+              ></stop>
+            </linearGradient>
+            <path
+              id="wave"
+              fill="url(#bg)"
+              d="M-363.852,502.589c0,0,236.988-41.997,505.475,0
+        s371.981,38.998,575.971,0s293.985-39.278,505.474,5.859s493.475,48.368,716.963-4.995v560.106H-363.852V502.589z"
+            />
+          </defs>
+          <g>
+            <use xlink:href="#wave" opacity=".3">
+              <animateTransform
+                attributeName="transform"
+                attributeType="XML"
+                type="translate"
+                dur="10s"
+                calcMode="spline"
+                values="270 230; -334 180; 270 230"
+                keyTimes="0; .5; 1"
+                keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
+                repeatCount="indefinite"
+              />
+            </use>
+            <use xlink:href="#wave" opacity=".6">
+              <animateTransform
+                attributeName="transform"
+                attributeType="XML"
+                type="translate"
+                dur="4s"
+                calcMode="spline"
+                values="-270 230;243 220;-270 230"
+                keyTimes="0; .6; 1"
+                keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
+                repeatCount="indefinite"
+              />
+            </use>
+            <use xlink:href="#wave" opacty="0.9">
+              <animateTransform
+                attributeName="transform"
+                attributeType="XML"
+                type="translate"
+                dur="6s"
+                calcMode="spline"
+                values="0 230;-140 200;0 230"
+                keyTimes="0; .4; 1"
+                keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
+                repeatCount="indefinite"
+              />
+            </use>
+          </g>
+        </svg>
       </section>
     </main>
     <footer>
