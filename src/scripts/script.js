@@ -24,8 +24,28 @@ if (citiesSection && sideBar && menu) {
         }
       });
     },
-    { threshold: 0.1 },
+    { threshold: 0.1 }
   );
 
   toggleColorHeader.observe(citiesSection);
 }
+
+const cards = document.querySelectorAll('.cards');
+
+const enterInScreen = new IntersectionObserver((entries) => {
+  entries.forEach(element => {
+    if (element.isIntersecting) {
+      element.target.classList.remove('exit');
+      element.target.classList.add('enter');
+    } else {
+      element.target.classList.remove('enter');
+      element.target.classList.add('exit');
+    }
+  });
+}, {
+  threshold: 0.8
+});
+
+cards.forEach(card => {
+  enterInScreen.observe(card);
+});

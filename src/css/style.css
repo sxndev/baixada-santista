@@ -4,11 +4,23 @@ html {
   scroll-padding-top: 10vh;
   scrollbar-width: none;
 }
+
 body {
   font-family: "Montserrat", sans-serif;
   background-color: var(--primary);
   color: var(--text);
   max-width: 100vw;
+}
+
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: var(--primary-color);
+  z-index: 9999;
+  transition: width 0.1s linear;
 }
 
 main {
@@ -45,10 +57,12 @@ main {
   font-weight: 700;
   position: relative;
 }
+
 .header-navigation ul li {
   position: relative;
   font-size: clamp(12px, 2vw, 20px);
 }
+
 .header-navigation ul li a::after,
 .cities-btn::after {
   content: "";
@@ -141,7 +155,7 @@ main {
     animation: fadeIn 1s ease-out;
     letter-spacing: 4px;
     font-family: var(--font-1);
-    font-size: clamp(45px, 7vw, 120px);
+    font-size: clamp(60px, 10vw, 230px);
   }
 
   & p {
@@ -273,10 +287,12 @@ svg {
 
   & #surfboard-img {
     display: none;
-    margin-top: 50px;
-    height: 500px;
+    /* margin-top: 50px; */
+    object-fit: cover;
+    
+    max-height: 500px;
     position: sticky;
-    top: 18vh;
+    top: 20vh;
     rotate: 180deg;
 
     @media (min-width: 1070px) {
@@ -291,6 +307,7 @@ svg {
   width: 60vw;
   gap: 50px;
   padding: 50px;
+  max-width: 70vw;
 
   @media (max-width: 1070px) {
     /* flex-direction: row; */
@@ -302,17 +319,17 @@ svg {
 }
 
 .cards {
-  color: var(--text);
+  color: var(--primary);
   min-height: 300px;
+  height: 40vh;
+  max-height: 600px;
   width: 100%;
-  max-width: 600px;
-  background-color: var(--primary);
+  box-shadow: 10px 10px 30px 1px;
   border-radius: 15px;
   transition: 0.5s ease-in-out transform;
 
   &:hover {
     transform: scale(1.05);
-    border: solid 2px white;
   }
 
   & a {
@@ -332,12 +349,14 @@ svg {
 
       & .text-container {
         background-color: var(--primary);
+        color: var(--text);
         width: 100%;
         height: 100%;
         border-radius: 0 0 15px 15px;
       }
     }
   }
+
   & img {
     width: 100%;
     min-width: 200px;
@@ -346,11 +365,12 @@ svg {
     object-fit: cover;
     border-radius: 15px 0px 0px 15px;
   }
+
   & .text-container {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    min-width: 200px;
+    min-width: 50%;
     width: 100%;
     height: 100%;
     padding: 20px;
@@ -358,12 +378,12 @@ svg {
 
     & h3 {
       font-family: var(--font-1);
-      font-size: clamp(35px, 5vw, 60px);
+      font-size: clamp(30px, 5vw, 60px);
       letter-spacing: 4px;
     }
 
     & p {
-      font-size: clamp(16px, 1.8vw, 20px);
+      font-size: clamp(20px, 1.8vw, 40px);
     }
   }
 }
