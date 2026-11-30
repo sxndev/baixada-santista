@@ -56,6 +56,8 @@ cards.forEach((card) => {
 // efeito paralax
 const waves = document.querySelector("svg");
 const text = document.querySelector(".container-text");
+const attractionText = document.getElementById('attraction-text');
+
 function paralaxEffect(...elements) {
   window.addEventListener("scroll", () => {
     const scrollPosition = window.scrollY;
@@ -65,12 +67,13 @@ function paralaxEffect(...elements) {
   });
 }
 
-paralaxEffect(waves, text);
+paralaxEffect(waves, text );
 
-const prevButton = document.getElementById("prev");
+const prevButton = document.getElementById("prev"); 
 const nextButton = document.getElementById("next");
 const attractionsList = document.getElementById("attractions-list");
 const attractions = document.querySelectorAll("#attractions-list li");
+
 
 let showAttraction = 0;
 
@@ -79,9 +82,7 @@ nextButton.addEventListener("click", () => {
 
   if (showAttraction === attractions.length) showAttraction = 0;
 
-  const elementWitdh = getComputedStyle(
-    attractions[showAttraction],
-  ).width.replace("px", "");
+  const elementWitdh = getComputedStyle(attractions[showAttraction]).width.replace("px", "");
 
   attractionsList.style.transform = `translateX(-${elementWitdh * showAttraction}px)`;
 });

@@ -8,10 +8,7 @@
     <link rel="stylesheet" href="./src/css/reset.css" />
     <link rel="stylesheet" href="./src/css/style.css" />
     <link rel="stylesheet" href="./src/css/animations.css" />
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/lenis@1.3.29/dist/lenis.css"
-    />
+
     <link
       rel="shortcut icon"
       href="./src/img/wave-abstract.jpg"
@@ -35,9 +32,8 @@
   <body id="home">
     <header class="header-navigation">
       <h1>
-        <a href="#welcome-section">
-          WAVE 013</h1>
-        </a>
+        <a href="#welcome-section"> WAVE 013 </a>
+      </h1>
       <nav>
         <div id="burguer-menu">
           <span></span>
@@ -124,7 +120,7 @@
                 repeatCount="indefinite"
               />
             </use>
-            <use xlink:href="#wave" opacty="0.9">
+            <use xlink:href="#wave" opacity="0.9">
               <animateTransform
                 attributeName="transform"
                 attributeType="XML"
@@ -288,51 +284,109 @@
 
       <section id="attractions">
         <div id="attraction-text">
-          <h3>Conheça os 5 melhores pontos turísticos da nossa região!</h3>
+          <h3>Conheça os 10 melhores pontos turísticos da nossa região!</h3>
           <p>Separamos lugares especiais para você conhecer.</p>
         </div>
         <div id="carousel-container">
           <ul id="attractions-list">
             <li>
-              <a href="./src/pages/praia-grande.html">
-                <img src="./src/img/praia-grande-2.jpg" alt="Imagem da Praia Grande">
-                <p>Praia Grande</p>
-              </a>
-            </li>
-            <li>
-              <a href="./src/pages/serra-do-mar.html">
-                <img src="./src/img/serra-do-mar.jpeg" alt="Imagem da Serra do Mar">
-                <p>Serra do Mar</p>
-              </a>
-            </li>
-            <li>
-              <a href="./src/pages/bertioga.html">
-                <img src="./src/img/guia-de-bertioga.webp" alt="Imagem de Bertioga">
-                <p>Bertioga</p>
+              <a href="./src/pages/sao-vicente.html">
+                <img
+                  src="./src/img/attractions/ilha-porchat.jpg"
+                  alt="Imagem da Ilha Porchat"
+                />
+                <p>Ilha Porchat - são vicente</p>
               </a>
             </li>
             <li>
               <a href="./src/pages/cubatao.html">
-                <img src="./src/img/mongagua.jpg" alt="Imagem de Cubatão">
-                <p>Mongaguá</p>
+                <img
+                  src="./src/img/serra-do-mar.jpeg"
+                  alt="Imagem da Serra do Mar"
+                />
+                <p>Serra do Mar - Cubatão</p>
               </a>
             </li>
             <li>
               <a href="./src/pages/santos.html">
-                <img src="./src/img/santos-2.jpg" alt="Imagem de Santos">
-                <p>Santos</p>
+                <img
+                  src="./src/img/attractions/museu-cafe.webp"
+                  alt="Imagem do Museu do Café"
+                />
+                <p>Museu do Café - Santos</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/bertioga.html">
+                <img
+                  src="./src/img/attractions/represa-itatinga.jpg"
+                  alt="Imagem da Represa de Itatinga"
+                />
+                <p>Represa de itatinga - bertioga</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/praia-grande.html">
+                <img
+                  src="./src/img/attractions/palacio-das-artes.jpg"
+                  alt="Imagem do Palácio das Artes"
+                />
+                <p>Palácio das Artes - Praia Grande</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/bertioga.html">
+                <img
+                  src="./src/img/attractions/forte-sao-joao.jpg"
+                  alt="Imagem do Forte São João"
+                />
+                <p>Forte São João - bertioga</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/guaruja.html">
+                <img
+                  src="./src/img/attractions/forte-andradas.jpg"
+                  alt="Imagem do Forte dos Andradas"
+                />
+                <p>Forte dos Andradas - guarujá</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/guaruja.html">
+                <img
+                  src="./src/img/attractions/acqua-mundo.webp"
+                  alt="Imagem do Acqua Mundo"
+                />
+                <p>Acqua Mundo - Guarujá</p>
+              </a>
+            </li>
+            <li>
+              <a href="./src/pages/mongagua.html">
+                <img
+                  src="./src/img/attractions/poco-das-antas.webp"
+                  alt="Imagem do Poço das Antas"
+                />
+                <p>poço das anta - mongaguá</p>
+              </a>
+            </li>
+
+            <li>
+              <a href="./src/pages/praia-grande.html">
+                <img
+                  src="./src/img/attractions/fortaleza-itaipu.webp"
+                  alt="Imagem da Fortaleza de Itaipu"
+                />
+                <p>fortaleza de itaipú - praia grande</p>
               </a>
             </li>
           </ul>
 
-          <div id="buttons-container">
-            <button id="prev">&longleftarrow;</button>
-            <button id="next">&longrightarrow;</button>
-          </div>
-
+          <button id="prev" type="button">&longleftarrow;</button>
+          <button id="next" type="button">&longrightarrow;</button>
         </div>
 
-         <svg
+        <svg
           version="1.1"
           xmlns="http://www.w3.org/2000/svg"
           xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -392,7 +446,7 @@
                 repeatCount="indefinite"
               />
             </use>
-            <use xlink:href="#wave" opacty="0.9">
+            <use xlink:href="#wave" opacity="0.9">
               <animateTransform
                 attributeName="transform"
                 attributeType="XML"
