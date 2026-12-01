@@ -213,6 +213,8 @@ svg {
   background-color: var(--primary);
 }
 
+/* estilos das cidades */
+
 .city-page {
   min-height: 90vh;
 }
@@ -314,82 +316,76 @@ svg {
     height: 100%;
     padding: 20px 40px;
   }
-}
 
-.cards {
-  color: var(--primary);
-  min-height: 300px;
-  height: 40vh;
-  max-height: 700px;
-  width: 100%;
-  box-shadow: 10px 10px 30px black;
-  border-radius: 15px;
-  transition: 0.5s ease-in-out transform;
-
-  & a {
-    display: flex;
-    height: 100%;
+  & .cards {
+    color: var(--primary);
+    min-height: 300px;
+    height: 40vh;
+    max-height: 700px;
     width: 100%;
-    min-width: 250px;
+    box-shadow: 10px 10px 30px black;
+    border-radius: 15px;
+    transition: 0.5s ease-in-out transform;
 
-    @media (max-width: 640px) {
+    & a {
+      display: flex;
+      height: 100%;
+      width: 100%;
+      min-width: 250px;
+
+      @media (max-width: 640px) {
+        flex-direction: column;
+
+        & img {
+          width: 100%;
+          height: 100%;
+          border-radius: 15px 15px 0 0;
+          object-fit: cover;
+        }
+
+        & .text-container {
+          background-color: var(--primary);
+          color: var(--text);
+          width: 100%;
+          height: 100%;
+          border-radius: 0 0 15px 15px;
+        }
+      }
+    }
+
+    & img {
+      width: 100%;
+      min-width: 200px;
+      height: 100%;
+      z-index: 0;
+      object-fit: cover;
+      border-radius: 15px 0px 0px 15px;
+    }
+
+    & .text-container {
+      display: flex;
       flex-direction: column;
+      gap: 10px;
+      min-width: 50%;
+      width: 100%;
+      height: 100%;
+      padding: 20px;
+      z-index: 2;
 
-      & img {
-        width: 100%;
-        height: 100%;
-        border-radius: 15px 15px 0 0;
-        object-fit: cover;
+      & h3 {
+        font-family: var(--font-1);
+        font-size: clamp(30px, 5vw, 60px);
+        letter-spacing: 4px;
       }
 
-      & .text-container {
-        background-color: var(--primary);
-        color: var(--text);
-        width: 100%;
-        height: 100%;
-        border-radius: 0 0 15px 15px;
+      & p {
+        font-size: clamp(16px, 1.5vw, 40px);
       }
-    }
-  }
-
-  & img {
-    width: 100%;
-    min-width: 200px;
-    height: 100%;
-    z-index: 0;
-    object-fit: cover;
-    border-radius: 15px 0px 0px 15px;
-  }
-
-  & .text-container {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    min-width: 50%;
-    width: 100%;
-    height: 100%;
-    padding: 20px;
-    z-index: 2;
-
-    & h3 {
-      font-family: var(--font-1);
-      font-size: clamp(30px, 5vw, 60px);
-      letter-spacing: 4px;
-    }
-
-    & p {
-      font-size: clamp(16px, 1.5vw, 40px);
     }
   }
 }
 
-@media (max-width: 425px) {
-  .about-city-texts {
-    padding: 10vh 10px 10px 10px;
-  }
-}
-
-#attractions {
+section#attractions {
   display: flex;
   justify-content: space-between;
   min-height: 70vh;
@@ -451,8 +447,8 @@ svg {
           z-index: 999;
 
           & img {
-            height: 60vh;          
-            max-height: 600px;  
+            height: 60vh;
+            max-height: 600px;
             width: 100%;
             object-fit: cover;
             border-radius: 10px;
@@ -497,6 +493,72 @@ svg {
     }
     #next {
       right: 0;
+    }
+  }
+}
+
+@media (max-width: 425px) {
+  .about-city-texts {
+    padding: 10vh 10px 10px 10px;
+  }
+}
+
+.city-attractions {
+  width: 100%;
+  padding: 5vw;
+  background-color: var(--primary);
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+
+  & .attractions-title {
+    font-family: var(--font-1);
+    font-size: clamp(35px, 6vw, 80px);
+    letter-spacing: 3px;
+    color: var(--text);
+    margin-bottom: 50px;
+    text-align: center;
+  }
+
+  & .attractions-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px,1fr));
+    gap: 40px;
+    width: 100%;
+  }
+
+  & .attraction-card {
+    display: flex;
+    flex-direction: column;
+    height: 70vh;
+    max-height: 500px;
+    color: var(--primary);
+
+    img {
+      width: 100%;
+      height: 50%;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .attraction-info {
+      padding: 25px;
+      display: flex;
+      min-height: 50%;
+      flex-direction: column;
+      border-radius: 0 0 10px 10px ;
+      background-color: var(--text);
+      gap: 12px;
+    }
+
+    .attraction-info h3 {
+      font-family: var(--font-1);
+      font-size: clamp(25px, 4vw, 35px);
+      letter-spacing: 2px;
+    }
+
+    .attraction-info p {
+      font-size: clamp(20px, 1.5vw, 40px);
     }
   }
 }
