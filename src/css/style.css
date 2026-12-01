@@ -558,7 +558,7 @@ section#attractions {
     }
 
     .attraction-info p {
-      font-size: clamp(20px, 1.5vw, 40px);
+      font-size: clamp(16px, 1.5vw, 40px);
     }
   }
 }
