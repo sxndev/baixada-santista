@@ -101,7 +101,6 @@ prevButton.addEventListener("click", () => {
 // configurações do mapa interativo
 
 const touristAttractions = [
-  // BERTIOGA
   {
     name: "Forte São João",
     city: "Bertioga",
@@ -121,7 +120,6 @@ const touristAttractions = [
     coordinates: [-23.7980, -45.9700]
   },
 
-  // CUBATÃO
   {
     name: "Caminhos do Mar",
     city: "Cubatão",
@@ -141,7 +139,6 @@ const touristAttractions = [
     coordinates: [-23.8910, -46.4250]
   },
 
-  // GUARUJÁ
   {
     name: "Acqua Mundo",
     city: "Guarujá",
@@ -161,7 +158,6 @@ const touristAttractions = [
     coordinates: [-23.9920, -46.2500]
   },
 
-  // ITANHAÉM
   {
     name: "Cama de Anchieta",
     city: "Itanhaém",
@@ -181,7 +177,6 @@ const touristAttractions = [
     coordinates: [-24.1830, -46.7880]
   },
 
-  // MONGAGUÁ
   {
     name: "Poço das Antas",
     city: "Mongaguá",
@@ -201,7 +196,6 @@ const touristAttractions = [
     coordinates: [-24.0960, -46.6200]
   },
 
-  // PERUÍBE
   {
     name: "Ruínas do Abarebebê",
     city: "Peruíbe",
@@ -221,7 +215,6 @@ const touristAttractions = [
     coordinates: [-24.3200, -47.0000]
   },
 
-  // PRAIA GRANDE
   {
     name: "Fortaleza de Itaipu",
     city: "Praia Grande",
@@ -241,7 +234,6 @@ const touristAttractions = [
     coordinates: [-24.0050, -46.4100]
   },
 
-  // SANTOS
   {
     name: "Museu do Café",
     city: "Santos",
@@ -261,7 +253,6 @@ const touristAttractions = [
     coordinates: [-23.973261, -46.322207]
   },
 
-  // SÃO VICENTE
   {
     name: "Ilha Porchat",
     city: "São Vicente",
@@ -281,6 +272,7 @@ const touristAttractions = [
     coordinates: [-23.9710, -46.3870]
   }
 ];
+
 const mapElement = document.getElementById("map");
 
 if (mapElement && typeof L !== "undefined") {
