@@ -475,6 +475,9 @@ section#attractions {
     }
 
     & button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
       height: 50px;
       width: 50px;
       background-color: white;
@@ -523,7 +526,7 @@ section#attractions {
 
   & .attractions-list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px,1fr));
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 40px;
     width: 100%;
   }
@@ -549,7 +552,7 @@ section#attractions {
       display: flex;
       min-height: 50%;
       flex-direction: column;
-      border-radius: 0 0 10px 10px ;
+      border-radius: 0 0 10px 10px;
       background-color: var(--text);
       gap: 12px;
     }
@@ -582,11 +585,15 @@ section#attractions {
     flex-direction: column;
   }
 
-  #map-info{
+  #map-info {
     height: 100%;
-    width: 50%; 
-    p { 
+    width: 50%;
+    p {
       font-family: var(--font-2);
+    }
+
+    @media (max-width: 920px) {
+      width: 100%;
     }
   }
 
@@ -596,11 +603,11 @@ section#attractions {
     height: 60vh;
     border-radius: 20px;
     z-index: 1;
-    @media (max-width: 920px) {
-    align-self:center ;
-      width: 80%;
 
-  }
+    @media (max-width: 920px) {
+      align-self: center;
+      width: 80%;
+    }
   }
 }
 
